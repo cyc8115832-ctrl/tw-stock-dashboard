@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:58:57.551225+08:00",
+  "generated_at": "2027-01-01T16:18:15.773018+08:00",
   "build_errors": [],
   "latest_signal": {
     "date": "2026-12",
@@ -703,13 +703,12 @@
   "three_line_v4": {
     "version": "v4",
     "config_sha256": "5019cbf47c6f",
-    "as_of_date": "2026-12-30",
+    "as_of_date": "2026-12-31",
     "freshness": {
       "twii_latest_date": "2026-12-31",
       "taifex_latest_date": "2026-11-24",
       "is_stale": true,
       "stale_reasons": [
-        "三線基準日(2026-12-30)落後大盤(2026-12-31)",
         "外資期貨(2026-11-24)尚未更新至(2026-12-31)"
       ]
     },
@@ -735,43 +734,43 @@
         "is_open": false,
         "eligible_assets": "限 0050 大盤 ETF 與高確定性龍頭權值股（嚴禁對題材/景氣循環股越跌越攤平）",
         "tranche_plan": "金字塔 3～5 批（拉開 8%～10% 價差），預留 1～2 年抱股耐心",
-        "summary": "🐢 烏龜 73.3、🐇 兔子 30.4 未達極端恐慌，長投維持紀律定期定額，保留加碼彈藥等兔子 < 20 或 0050 深跌分批觸發。"
+        "summary": "🐢 烏龜 67.7、🐇 兔子 28.3 未達極端恐慌，長投維持紀律定期定額，保留加碼彈藥等兔子 < 20 或 0050 深跌分批觸發。"
       },
       "anti_mismatch_rule": "⚠️ 防邏輯錯位紅線：① 嚴禁『左側買、右側砍』（因便宜抄底卻在續跌 15% 時恐慌停損）；② 嚴禁『右側追、左側凹』（追突破失敗不砍、改口領股息變套牢）。下單前先決定這筆錢屬於哪個錢包！"
     },
     "rabbit": {
-      "score": 30.4,
-      "raw_score": 29.8,
+      "score": 28.3,
+      "raw_score": 26.1,
       "state": "煞車",
-      "delta_1d": -0.7,
+      "delta_1d": -2.2,
       "dir_5d": "↗",
-      "us_source_date": "2026-12-29",
+      "us_source_date": "2026-12-30",
       "components": [
         {
           "key": "sox_rel_ma100",
           "label": "費半相對 100 日均線",
           "source": "美股日頻",
-          "source_date": "2026-12-29",
+          "source_date": "2026-12-30",
           "weight": 15.0,
-          "raw_display": "-12.3%",
-          "score": 7.2,
-          "contribution": 1.54
+          "raw_display": "-13.4%",
+          "score": 6.0,
+          "contribution": 1.28
         },
         {
           "key": "nvda_ret_60d",
           "label": "輝達 (NVDA) 60 日報酬",
           "source": "美股日頻",
-          "source_date": "2026-12-29",
+          "source_date": "2026-12-30",
           "weight": 15.0,
-          "raw_display": "-40.1%",
-          "score": 1.1,
-          "contribution": 0.23
+          "raw_display": "-42.8%",
+          "score": 0.7,
+          "contribution": 0.14
         },
         {
           "key": "csp_above_ma60_pct",
           "label": "美股 CSP 四巨頭站上季線比例",
           "source": "美股日頻",
-          "source_date": "2026-12-29",
+          "source_date": "2026-12-30",
           "weight": 15.0,
           "raw_display": "50%",
           "score": 50.0,
@@ -781,27 +780,27 @@
           "key": "vix_inv",
           "label": "VIX 恐慌指數（反向計分）",
           "source": "美股日頻",
-          "source_date": "2026-12-29",
+          "source_date": "2026-12-30",
           "weight": 10.0,
-          "raw_display": "15.55",
-          "score": 67.1,
-          "contribution": 9.58
+          "raw_display": "16.82",
+          "score": 47.5,
+          "contribution": 6.78
         },
         {
           "key": "us10y_inv",
           "label": "美國 10 年期公債殖利率（反向）",
           "source": "美股日頻",
-          "source_date": "2026-12-29",
+          "source_date": "2026-12-30",
           "weight": 5.0,
           "raw_display": "5.06%",
-          "score": 3.7,
-          "contribution": 0.27
+          "score": 3.9,
+          "contribution": 0.28
         },
         {
           "key": "yield_spread",
           "label": "美債 10Y-2Y 殖利率利差",
           "source": "美股日頻",
-          "source_date": "2026-12-29",
+          "source_date": "2026-12-30",
           "weight": 5.0,
           "raw_display": "-",
           "score": null,
@@ -811,11 +810,11 @@
           "key": "usdtwd_chg20_inv",
           "label": "台幣匯率 20 日變動（升值加分）",
           "source": "台股日頻",
-          "source_date": "2026-12-30",
+          "source_date": "2026-12-31",
           "weight": 10.0,
-          "raw_display": "+0.40%",
-          "score": 52.0,
-          "contribution": 7.43
+          "raw_display": "+0.50%",
+          "score": 48.5,
+          "contribution": 6.93
         },
         {
           "key": "txf_foreign_oi_level",
@@ -840,20 +839,20 @@
       ]
     },
     "tortoise": {
-      "score": 73.3,
+      "score": 67.7,
       "state": "趨緩",
       "latest_ym": "2026-11",
       "components": [
         {
           "key": "pmi_new_orders",
           "label": "台灣製造業 PMI 新訂單",
-          "ym": "2026-10",
-          "published_at": "2026-11-02",
-          "source_date": "2026-10 (11-02)",
+          "ym": "2026-11",
+          "published_at": "2026-12-01",
+          "source_date": "2026-11 (12-01)",
           "weight": 25.0,
-          "raw_display": "55.0",
-          "score": 58.3,
-          "contribution": 14.58
+          "raw_display": "51.2",
+          "score": 36.1,
+          "contribution": 9.03
         },
         {
           "key": "export_orders_yoy_usd",
@@ -913,11 +912,11 @@
       ]
     },
     "market": {
-      "close": 39075.91,
+      "close": 38835.27,
       "etf_0050_close": 91.5,
       "etf_0050_date": "2026-12-30",
-      "ma20": 38618.54,
-      "ma60": 42174.91,
+      "ma20": 38497.7,
+      "ma60": 42014.23,
       "above_ma20": true,
       "state": "空頭",
       "pace": "防守"
@@ -938,25 +937,25 @@
       "action_key": "警覺減倉",
       "action_badge": "⛔ 警覺減倉",
       "actual_target_pct": 15,
-      "regime_directive": "【⛔ 狀態 3：煞車防守期｜⛔ 警覺減倉（建議持股 15%）】🐇 兔子 30.4 分（煞車）× 🐢 烏龜 73.3 分（趨緩）啟動氣囊保護！2026 回溯實證煞車期硬買停損率高達 45.4%，系統自動鎖定買訊禁接刀；虧損破月線 🔵▼ 嚴禁攤平（破 -10% 停損），高檔複合賣訊優先減碼。",
+      "regime_directive": "【⛔ 狀態 3：煞車防守期｜⛔ 警覺減倉（建議持股 15%）】🐇 兔子 28.3 分（煞車）× 🐢 烏龜 67.7 分（趨緩）啟動氣囊保護！2026 回溯實證煞車期硬買停損率高達 45.4%，系統自動鎖定買訊禁接刀；虧損破月線 🔵▼ 嚴禁攤平（破 -10% 停損），高檔複合賣訊優先減碼。",
       "calendar_id": "cal_4_normal_watch",
-      "calendar_title": "🗓️ 日曆時段 4（12月30日｜常態美股 AI 與價量籌碼追蹤期）",
+      "calendar_title": "🗓️ 日曆時段 4（12月31日｜常態美股 AI 與價量籌碼追蹤期）",
       "calendar_desc": "月報與季報空窗期，專注追蹤 🐇 兔子線（美股 AI 巨頭 NVDA/CSP、費半、外資期貨）與個股是否出現「⚠️ 價量營收背離」或大戶資金流出。"
     },
     "three_month_summary": {
       "window_days": 60,
       "fast_window_days": 20,
       "slow_window_days": 40,
-      "start_date": "2026-12-02",
-      "slow_start_date": "2026-11-04",
-      "end_date": "2026-12-30",
-      "rabbit_start": 13.1,
-      "rabbit_end": 30.4,
+      "start_date": "2026-12-03",
+      "slow_start_date": "2026-11-05",
+      "end_date": "2026-12-31",
+      "rabbit_start": 15.6,
+      "rabbit_end": 28.3,
       "tortoise_start": 79.1,
-      "tortoise_end": 73.3,
-      "twii_ret_1m_pct": -5.28,
-      "twii_ret_3m_pct": -19.39,
-      "chart_meaning": "🐇 兔子近 1 月由 13 分走高至 30 分（煞車）；📈 大盤近 1 月回檔 -5.3%（收 39,076 點，空頭／站上月線）；🐢 烏龜近 2 月由 79 分轉緩至 73 分（趨緩）。",
+      "tortoise_end": 67.7,
+      "twii_ret_1m_pct": -7.63,
+      "twii_ret_3m_pct": -21.88,
+      "chart_meaning": "🐇 兔子近 1 月由 16 分走高至 28 分（煞車）；📈 大盤近 1 月回檔 -7.6%（收 38,835 點，空頭／站上月線）；🐢 烏龜近 2 月由 79 分轉緩至 68 分（趨緩）。",
       "investment_stance": "⛔ 警覺減倉（建議持股 15%）：兔子煞車加上烏龜「趨緩」，雙弱警戒降到 15% 輕倉防補跌。"
     },
     "action_table": [
@@ -1004,18 +1003,6 @@
       }
     ],
     "series": [
-      {
-        "date": "2023-11-17",
-        "twii": 17208.95,
-        "etf_0050": 30.57,
-        "twii_ma20": 16549.49,
-        "twii_ma60": 16564.55,
-        "rabbit": 63.0,
-        "rabbit_state": "加速",
-        "tortoise": 26.4,
-        "tortoise_state": "復甦",
-        "target_pct": 100
-      },
       {
         "date": "2023-11-20",
         "twii": 17210.47,
@@ -9832,8 +9819,8 @@
         "twii_ma60": 44962.6,
         "rabbit": 9.4,
         "rabbit_state": "煞車",
-        "tortoise": 85.3,
-        "tortoise_state": "擴張",
+        "tortoise": 79.8,
+        "tortoise_state": "趨緩",
         "target_pct": 15
       },
       {
@@ -9844,8 +9831,8 @@
         "twii_ma60": 44880.72,
         "rabbit": 13.1,
         "rabbit_state": "煞車",
-        "tortoise": 85.3,
-        "tortoise_state": "擴張",
+        "tortoise": 79.8,
+        "tortoise_state": "趨緩",
         "target_pct": 15
       },
       {
@@ -9856,8 +9843,8 @@
         "twii_ma60": 44817.15,
         "rabbit": 15.6,
         "rabbit_state": "煞車",
-        "tortoise": 85.3,
-        "tortoise_state": "擴張",
+        "tortoise": 79.8,
+        "tortoise_state": "趨緩",
         "target_pct": 15
       },
       {
@@ -9868,8 +9855,8 @@
         "twii_ma60": 44724.02,
         "rabbit": 18.9,
         "rabbit_state": "煞車",
-        "tortoise": 85.3,
-        "tortoise_state": "擴張",
+        "tortoise": 79.8,
+        "tortoise_state": "趨緩",
         "target_pct": 15
       },
       {
@@ -9880,8 +9867,8 @@
         "twii_ma60": 44583.35,
         "rabbit": 13.5,
         "rabbit_state": "煞車",
-        "tortoise": 85.3,
-        "tortoise_state": "擴張",
+        "tortoise": 79.8,
+        "tortoise_state": "趨緩",
         "target_pct": 15
       },
       {
@@ -9892,8 +9879,8 @@
         "twii_ma60": 44447.87,
         "rabbit": 13.9,
         "rabbit_state": "煞車",
-        "tortoise": 85.3,
-        "tortoise_state": "擴張",
+        "tortoise": 79.8,
+        "tortoise_state": "趨緩",
         "target_pct": 15
       },
       {
@@ -9904,7 +9891,7 @@
         "twii_ma60": 44305.37,
         "rabbit": 15.4,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -9916,7 +9903,7 @@
         "twii_ma60": 44171.03,
         "rabbit": 15.9,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -9928,7 +9915,7 @@
         "twii_ma60": 44014.85,
         "rabbit": 12.8,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -9940,7 +9927,7 @@
         "twii_ma60": 43867.62,
         "rabbit": 13.9,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -9952,7 +9939,7 @@
         "twii_ma60": 43710.79,
         "rabbit": 12.1,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -9964,7 +9951,7 @@
         "twii_ma60": 43561.09,
         "rabbit": 10.3,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -9976,7 +9963,7 @@
         "twii_ma60": 43427.41,
         "rabbit": 13.0,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -9988,7 +9975,7 @@
         "twii_ma60": 43281.68,
         "rabbit": 18.9,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -10000,7 +9987,7 @@
         "twii_ma60": 43145.05,
         "rabbit": 22.9,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -10012,7 +9999,7 @@
         "twii_ma60": 42992.84,
         "rabbit": 24.9,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -10024,7 +10011,7 @@
         "twii_ma60": 42811.4,
         "rabbit": 25.3,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -10036,7 +10023,7 @@
         "twii_ma60": 42644.99,
         "rabbit": 29.2,
         "rabbit_state": "煞車",
-        "tortoise": 84.0,
+        "tortoise": 78.4,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -10048,7 +10035,7 @@
         "twii_ma60": 42482.3,
         "rabbit": 30.9,
         "rabbit_state": "煞車",
-        "tortoise": 73.3,
+        "tortoise": 67.7,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -10060,7 +10047,7 @@
         "twii_ma60": 42329.53,
         "rabbit": 31.1,
         "rabbit_state": "煞車",
-        "tortoise": 73.3,
+        "tortoise": 67.7,
         "tortoise_state": "趨緩",
         "target_pct": 15
       },
@@ -10072,7 +10059,19 @@
         "twii_ma60": 42174.91,
         "rabbit": 30.4,
         "rabbit_state": "煞車",
-        "tortoise": 73.3,
+        "tortoise": 67.7,
+        "tortoise_state": "趨緩",
+        "target_pct": 15
+      },
+      {
+        "date": "2026-12-31",
+        "twii": 38835.27,
+        "etf_0050": 91.5,
+        "twii_ma20": 38497.7,
+        "twii_ma60": 42014.23,
+        "rabbit": 28.3,
+        "rabbit_state": "煞車",
+        "tortoise": 67.7,
         "tortoise_state": "趨緩",
         "target_pct": 15
       }
@@ -10163,7 +10162,7 @@
     ],
     "reached_tranches": 2,
     "right_action": "🛡️ 右側防守：三線處於 ⛔ 警覺減倉（建議 15%）且站上月線，波段資金嚴守輕倉，不搶反彈。",
-    "left_action": "💎 左側分批視窗開啟：景氣基本面未衰退（🐢 73.3 ≥ 50），0050 自 52 週高點已回檔 -21.5%（觸及第 2/4 批），長投閒錢可依金字塔紀律分批慢買，嚴禁單筆 All-in。",
+    "left_action": "💎 左側分批視窗開啟：景氣基本面未衰退（🐢 67.7 ≥ 50），0050 自 52 週高點已回檔 -21.5%（觸及第 2/4 批），長投閒錢可依金字塔紀律分批慢買，嚴禁單筆 All-in。",
     "method_note": "ETF 不套用單一個股 EPS 公式；改採【近 8 年年線 (240MA) 乖離歷史分位通道 ＋ 52 週回檔金字塔分批 ＋ TTM 配息殖利率 ＋ 三線 v4】四維評估。"
   },
   "ai_cycle_divergence": [
@@ -12098,7 +12097,7 @@
       "stage3_score": 25.0,
       "stage4_score": 7.0,
       "market_state": "WATCH",
-      "twii_close": 39075.9
+      "twii_close": 38835.3
     }
   ],
   "scorecard": [
@@ -13820,8 +13819,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -13841,8 +13838,6 @@
       "model_sun_status": "🟢 特價好球帶",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -14700,8 +14695,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -14721,8 +14714,6 @@
       "model_sun_status": "🟢 特價好球帶",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -15294,8 +15285,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -15315,8 +15304,6 @@
       "model_sun_status": "🟢 便宜低估區",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -16447,8 +16434,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -16468,8 +16453,6 @@
       "model_sun_status": "🟢 便宜低估區",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -18538,8 +18521,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -18559,8 +18540,6 @@
       "model_sun_status": "🟢 便宜～合理中樞區",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -19437,8 +19416,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -19458,8 +19435,6 @@
       "model_sun_status": "🔴 瘋狂過熱區",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -24097,8 +24072,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -24118,8 +24091,6 @@
       "model_sun_status": "🟢 特價好球帶",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -24977,8 +24948,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -24998,8 +24967,6 @@
       "model_sun_status": "🟢 特價好球帶",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -25571,8 +25538,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -25592,8 +25557,6 @@
       "model_sun_status": "🟢 便宜低估區",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -26724,8 +26687,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -26745,8 +26706,6 @@
       "model_sun_status": "🟢 便宜低估區",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -28815,8 +28774,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -28836,8 +28793,6 @@
       "model_sun_status": "🟢 便宜～合理中樞區",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -29714,8 +29669,6 @@
       "data_eligible": false,
       "data_quality_status": "pending",
       "data_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -29735,8 +29688,6 @@
       "model_sun_status": "🔴 瘋狂過熱區",
       "valuation_is_reference_only": true,
       "valuation_quality_reasons": [
-        "月營收原始來源或官方回應雜湊缺漏",
-        "月營收尚未完成官方交叉核對",
         "TTM／三月年增所需15個月的逐月官方證據未齊或金額不符",
         "季報及每股盈餘股數基準尚未核實",
         "季報普通股盈餘與股數官方證據缺漏",
@@ -29840,7 +29791,7 @@
       },
       {
         "name": "全球銅博士期貨",
-        "value": "$6.03/lb",
+        "value": "$5.98/lb",
         "light": "green",
         "date": "2026-12-31",
         "source": "COMEX (HG=F)",
@@ -30388,16 +30339,16 @@
   "release_readiness": {
     "schema_version": "evidence-gates-v2",
     "input_sha256": {
-      "stock_revenue_live.json": "f990100d8a0a91372a296deabc813eefd00f1a03e05eba37b03fc014759a6a32",
-      "stock_quarterly_live.json": "067a207e54dd92d702c49b531e5d7bbdcf86b5a2376eb0c2869c0adc674eb254",
+      "stock_revenue_live.json": "129c5ec9143d8e29f8a8c72b905ff7ac239514590cffbcac32e4645009795293",
+      "stock_quarterly_live.json": "02562b3de0a0611fe9d09ec0c89bd7e0eef64dd0bc1527441863e5888792baab",
       "stock_price_evidence.json": "fa31f144ec70b0813185ef165dfa9dae8698c47ad6598f40fadb742ac5973b1b",
-      "aligned_monthly.parquet": "777470d220d888e0d2736ab0cebac140cb95fb1e95986bf0989d8bd30369daf2",
+      "aligned_monthly.parquet": "e6633b175d6dd26a0fb5b7826cb8509f778007a8697e7e54b23f79d78a0067e3",
       "latest_signal.json": "a418e3485680f04f4c89cb592148265fda2a659c2f8039a77b70cd47c738a573",
       "portfolio_backtest_metadata.json": "84fe6c1664c5609051d54677772a3b3a06fd31a3a94219e3d045776729cbcf70",
       "macro_verifications.json": null,
       "valuation_verifications.json": null,
       "model_acceptance.json": null,
-      "tw_stocks_daily.parquet": "9db0294a7336eb41b56a01c334d1aa4d338655cc10d68f544544c8c7c97b55c2",
+      "tw_stocks_daily.parquet": "c3b9039da8df26a0856e181b9fe3872b595fbe134a69926c641cf8a320ab6619",
       "tw_stocks_group2_daily.parquet": "e13310d2c3d762214436faa7f6054b41234a48c1a1651424e7677d072083977f"
     },
     "publication_ready": false,
@@ -30559,13 +30510,13 @@
       "歷史可得資料、股息／股數事件、歷史股池及樣本外驗收未齊"
     ],
     "delivery_scope": "離線與模擬管道；真正送達另行確認",
-    "snapshot_id": "a2212793620f2d2f0566b37ea51735ab35f4474bce2d3528b4f9605e9b034467",
-    "checked_at": "2027-01-01T08:58:57.527264+08:00"
+    "snapshot_id": "c3d7b793d5ab5b44b15b69bf69054d2d96ef03f7d0ecf0e26398ee85869d3f40",
+    "checked_at": "2027-01-01T16:18:15.745624+08:00"
   },
   "input_sha256": {
     "adaptive_scorecard_history.csv": "4524e677c67dd9a40623b2b3acc0168924e9013312b2dfba8c72c4de6b1af74e",
     "adaptive_scorecard_history.parquet": "ac18cf202ed4b88d13db0c1479862cdf9f0b01bfa92dfa24b21fcfbdd05c34fd",
-    "aligned_monthly.parquet": "777470d220d888e0d2736ab0cebac140cb95fb1e95986bf0989d8bd30369daf2",
+    "aligned_monthly.parquet": "e6633b175d6dd26a0fb5b7826cb8509f778007a8697e7e54b23f79d78a0067e3",
     "benchmark_daily.parquet": "97a4f9b07d6cd14b515b82cbfe3ad1b0533f72f0b3714c35618aa02359c9b61a",
     "cbc_money_supply.csv": "86ff8fd5645bb04bcbb30b040bd69b1e7bfb24da1eb5cd21daf4af2af3c8b8de",
     "cbc_money_supply.parquet": "84a0ba942610a2e3f71c22a6c4bd5a8db392546dee65261804f3bae816efdd73",
@@ -30574,30 +30525,30 @@
     "csp_indicators.parquet": "085e3c5dc007f82f5ddefb96c6b444d5d871b0eea26c52eadfeb8d7da9af7b38",
     "customs_monthly.parquet": "baebab82ea4706ec50a325c51050728561e83409e901be8d53bef6ad605c8f92",
     "etf_0050_daily.parquet": "b12012967f6d4b1b4619541b1f968e1d648e0b2ea78678a4be2a0e4c49a68bfe",
-    "etf_0050_meta.json": "6d6219987215928c232291b6e552b277619bc584bed1476386f1fa26ab3213f2",
+    "etf_0050_meta.json": "2c852b4867d4dfb20e6eff7f67a367e1f5301910ac6309b8f9a5157850efe621",
     "export_orders_monthly.parquet": "73d7e8d3c3abd17e1a198ad42096f5c0791f757838042864612be4c19ef1d33b",
     "last_dispatch.json": "11bb982851f89cdaa293e058aa6b3183901b70018ddfeb179df2706faf3fa6e0",
     "latest_signal.json": "a418e3485680f04f4c89cb592148265fda2a659c2f8039a77b70cd47c738a573",
-    "market_indicators.csv": "915e04c68d77b92fa6b65603ca293c9daa4dd0343bd378cec6673786022a263d",
-    "market_indicators.parquet": "6e20358045ec18bb62fc5e378d84899f6656ced9b049d4397928850c351454a1",
+    "market_indicators.csv": "4ef8356cc5f77c239fbc707635a376565803a6ad641462511299f0d64d6f8434",
+    "market_indicators.parquet": "17f0b7e166f8df5b7f4ce4d7d8f6a333d8a8f68efad3cd6b1fc05b6fbbc72aa5",
     "market_revenue_monthly.parquet": "2281fca3a314944a7e798febab62a4994080f31d4d0ba458f2d318ed45fc66e2",
     "ndc_indicators.csv": "8f53b2e50acf6c20e1db3ca1709a0dd86e62164f2497e06bf5fef34e643afa68",
     "ndc_indicators.parquet": "d8619a2eee65072c3c9134f134b705451f4889656cd5f1a76aba3fbd972e1d93",
-    "pmi_monthly.parquet": "6b8e10ba8964684f23566f4cf86a4c4990ac7152c0b306955998b29a3e05e201",
+    "pmi_monthly.parquet": "1f0c37c53b08fa017d954f4e3f7f12e6aaaa0c56f569a5fa15fba96d7a2e4950",
     "portfolio_backtest_metadata.json": "84fe6c1664c5609051d54677772a3b3a06fd31a3a94219e3d045776729cbcf70",
     "portfolio_backtest_results.parquet": "7ffe7a7e9b70814ccc8f49220653a2a0bcceddba71ce59e0bdbc3f90586afc20",
     "reporting_calendars.json": "6dfd43da7504082d5af3ff19677a69ca4e0f2bc6cfff80c2bbc6eee8613c3421",
     "scorecard.csv": "46f4044ea8dd02cd04616df637757ea37fbacf5cf6a168a0758e513f8a4680eb",
     "scorecard_history.parquet": "323c5119d7434f9f7fa2f3b887b141dacc543c6ff2d9fe360e92d314e7553bc6",
     "scorecard_summary.json": "ae0f28a41e09e87833762e34fff5dafa6d7993d7925a63ff95b5e1841cc5aa9b",
-    "stock_fundamentals_emerging.json": "4b2bc104f3f132ffd56017ca4373185a89a09baa338af644ee6b7e0c8c017b04",
+    "stock_fundamentals_emerging.json": "d75dce31d366918878b2a02520149ede1090c908bc10cddb68fb8b6757a4c6f2",
     "stock_price_evidence.json": "fa31f144ec70b0813185ef165dfa9dae8698c47ad6598f40fadb742ac5973b1b",
-    "stock_quarterly_live.json": "067a207e54dd92d702c49b531e5d7bbdcf86b5a2376eb0c2869c0adc674eb254",
-    "stock_revenue_emerging.json": "5102f775df9acc530bb5934e75e2aa5804f06429c43943970266a1682ee47931",
-    "stock_revenue_live.json": "f990100d8a0a91372a296deabc813eefd00f1a03e05eba37b03fc014759a6a32",
+    "stock_quarterly_live.json": "02562b3de0a0611fe9d09ec0c89bd7e0eef64dd0bc1527441863e5888792baab",
+    "stock_revenue_emerging.json": "168ae2f551f19cffebaa3ee76da2108ba523f3d72a65b7447329747fcda3b7cf",
+    "stock_revenue_live.json": "129c5ec9143d8e29f8a8c72b905ff7ac239514590cffbcac32e4645009795293",
     "taifex_txf_daily.parquet": "c0496124a5003ded7d8df78c164600050fb52d23285d0e0405aa4102bb540bd5",
     "taifex_txf_institutional.parquet": "ef1725505e4d66a7b8dc734afbb5f15cad98a11a63fd7b9eb8bb042caa3d7f03",
-    "tw_stocks_daily.parquet": "9db0294a7336eb41b56a01c334d1aa4d338655cc10d68f544544c8c7c97b55c2",
+    "tw_stocks_daily.parquet": "c3b9039da8df26a0856e181b9fe3872b595fbe134a69926c641cf8a320ab6619",
     "tw_stocks_emerging_daily.parquet": "da3f294f3a91efce9450a6dec1e93c22a875df964d835aed59c59a209eff7d32",
     "tw_stocks_emerging_high.parquet": "3a37b97a2b3bbb3f2414b5da9850ed5797dbc9edc818700884cef5e8494380b7",
     "tw_stocks_emerging_low.parquet": "48238999997fd9dc7efb3f8a4bc33d6d19366fb9d9b0792ddfab456abbb4eec3",
@@ -30608,11 +30559,11 @@
     "tw_stocks_group2_volume.parquet": "82ff30126cc9e12713004e413fabf8e19c00f2f4898481f6321fa727b741a784",
     "tw_stocks_high.parquet": "846be96ccdff76a8baa8de1f9669516c74ad543c4eb91e633e503859b69b719a",
     "tw_stocks_low.parquet": "5f8627ef04f2272b0142ae6da95fb385b2294d32311ffb25220f647e3ece1b2b",
-    "tw_stocks_volume.parquet": "c3103d3fb9532c27423e2d1ad5934dcbc6dd366b22da4e77c349d21860b827a4",
+    "tw_stocks_volume.parquet": "cae00752bc506db505c9ea5765ddd997c966712ed3e379183272817a65f26391",
     "twse_market.csv": "b495a971dbb7cbe5fc5446c53b988eafe7f959c9e767158a40e9d6d2018bf753",
     "twse_market.parquet": "a89241f47f2b3805f7687ae9afa5a057c95e1f3809a1e770d353063cbbacd812",
     "implementation_sha256": "ba98f0842d8b9cc12ef5fbaa5205f547dd2396a071e813f641f4905f2ba73992"
   },
   "snapshot_schema": "dashboard-snapshot-v1",
-  "snapshot_id": "a9b54c42e95f80d2ab826131f4d1eadc127dd01c036880198387951c8b068137"
+  "snapshot_id": "ef46d055fe9d2a4bac5caf53555d930cb9a1836149ca2f3ce14d5e939252353f"
 }
